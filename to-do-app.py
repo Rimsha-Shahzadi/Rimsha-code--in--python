@@ -38,3 +38,14 @@ def task():
         task_name=input("Enter task {i}=")
         tasks.eppend(task_name)
     print(f"Today's tasks are\n {task}")  
+    
+def task():
+    tasks= []
+    print("---Welcome to the task management app---")
+    total_task=int(input("Enter task you want to add:"))
+    for i in range(1,total_task+1):
+        task_name=input("Enter task {i}=")
+        tasks.eppend(task_name)
+    print(f"Today's tasks are\n {task}")  
+
+    
